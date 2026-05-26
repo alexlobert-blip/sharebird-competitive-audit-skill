@@ -1,0 +1,16 @@
+{
+  "name": "sharebird-competitive-audit-skill",
+  "description": "Sharebird marketplace — Competitive Audit skill for PMMs scoping a state-of-X research report.",
+  "owner": {
+    "name": "Sharebird",
+    "email": "hello@sharebird.com",
+    "url": "https://sharebird.com"
+  },
+  "plugins": [
+    {
+      "name": "sharebird-competitive-audit",
+      "source": ".",
+      "description": "Walks a PMM through a competitive audit before funding a research report — refine hypothesis, expand competitors, fetch + extract reports, produce a pre-read pack per report, synthesize a white-space matrix and a populated XLSX."
+    }
+  ]
+}

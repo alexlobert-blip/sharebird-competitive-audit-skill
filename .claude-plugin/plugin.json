@@ -1,0 +1,11 @@
+{
+  "name": "sharebird-competitive-audit",
+  "description": "Helps a PMM audit the competitive landscape for a state-of-X research report — refines the report hypothesis, expands the competitor list, fetches accessible reports, structures a pre-read pack per report, then synthesizes a white-space matrix and a populated audit XLSX. Companion to the Jeremy Hemsworth playbook on building State-of-Product-style reports. Triggers eagerly on phrases like 'competitive audit', 'audit competing reports', 'state of report research', 'find category-adjacent reports', 'research the landscape', or anytime a PMM is deciding whether to fund a research report.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Sharebird",
+    "email": "hello@sharebird.com"
+  },
+  "homepage": "https://github.com/alexlobert-blip/sharebird-competitive-audit-skill",
+  "license": "MIT"
+}

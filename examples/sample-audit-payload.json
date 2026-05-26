@@ -1,0 +1,67 @@
+{
+  "topic_slug": "state-of-product-2026",
+  "hypothesis": "The existing State-of-Product reports stop at AI/collaboration topics — we differentiate by reaching the emotional layer (confidence, identity, self-perception) across the broader product team.",
+  "rows": [
+    {
+      "report_name": "Generic Competitor Report A — illustrative",
+      "publisher": "[Generic vendor — placeholder]",
+      "year": 2024,
+      "respondent_count": 500,
+      "roles_covered": "PM only",
+      "regions": "US-centric",
+      "top_themes": "AI tooling · productivity · job satisfaction",
+      "question_count": 18,
+      "design_density": "[Read & confirm]",
+      "quote_treatment": "[Read & confirm]",
+      "chart_types": "[Read & confirm]",
+      "page_count": 42,
+      "differentiation_opportunity": "Larger sample. Broader role mix. Emotional layer untouched."
+    },
+    {
+      "report_name": "Community Report B (alliance) — illustrative",
+      "publisher": "[Generic community — placeholder]",
+      "year": 2024,
+      "respondent_count": 800,
+      "roles_covered": "PM only",
+      "regions": "US + UK",
+      "top_themes": "Career growth · AI · compensation",
+      "question_count": 24,
+      "design_density": "Light",
+      "quote_treatment": "None",
+      "chart_types": "Basic bars",
+      "page_count": 36,
+      "differentiation_opportunity": "Heavier design treatment. Broader regions. Add EU presence."
+    },
+    {
+      "report_name": "Vendor-sponsored Report C — illustrative",
+      "publisher": "[Generic vendor — placeholder]",
+      "year": 2023,
+      "respondent_count": 600,
+      "roles_covered": "PM + designer",
+      "regions": "US-only",
+      "top_themes": "Tools, collaboration, remote work",
+      "question_count": 20,
+      "design_density": "Heavy",
+      "quote_treatment": "Sparse",
+      "chart_types": "Mixed",
+      "page_count": 58,
+      "differentiation_opportunity": "Add 2024 data. Broader roles. Less branded narrative."
+    }
+  ],
+  "your_planned_report": {
+    "report_name": "[Your planned report — State of Product 2026]",
+    "publisher": "[Your company]",
+    "year": 2026,
+    "respondent_count": 2000,
+    "roles_covered": "PM + designer + eng lead + analyst",
+    "regions": "Global (US + UK + multi-EU + APAC)",
+    "top_themes": "Confidence · AI · self-perception · future of role · collaboration",
+    "question_count": 25,
+    "design_density": "Heavy",
+    "quote_treatment": "Heavy",
+    "chart_types": "Mixed (cross-tabs by region/role)",
+    "page_count": 100,
+    "differentiation_opportunity": "Largest sample. Broadest roles. Emotional layer + EU depth + Atlassian POV."
+  },
+  "output_path": "~/Downloads/competitive-audit-state-of-product-2026.xlsx"
+}
