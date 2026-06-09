@@ -23,18 +23,18 @@ The key design move: a **pre-read pack per report** — a structured 1-page Mark
 
 ```bash
 curl -L -o sharebird-competitive-audit.zip \
-  https://github.com/alexlobert-blip/sharebird-competitive-audit-skill/releases/latest/download/sharebird-competitive-audit-v0.1.0.zip
+  https://github.com/Sharebird/sharebird-competitive-audit-skill/releases/latest/download/sharebird-competitive-audit-v0.1.0.zip
 unzip sharebird-competitive-audit.zip -d ~/sharebird-competitive-audit
 ```
 
 Then add the skill through your Claude client — Claude.app: Customize → Skills → `+` → point at the unzipped `skills/sharebird-competitive-audit/` directory.
 
-(For future versions, browse https://github.com/alexlobert-blip/sharebird-competitive-audit-skill/releases and grab the latest `.zip`.)
+(For future versions, browse https://github.com/Sharebird/sharebird-competitive-audit-skill/releases and grab the latest `.zip`.)
 
 ### Option B — clone the repo and symlink
 
 ```bash
-git clone https://github.com/alexlobert-blip/sharebird-competitive-audit-skill.git
+git clone https://github.com/Sharebird/sharebird-competitive-audit-skill.git
 cd sharebird-competitive-audit-skill
 
 # Symlink into the Claude Code CLI skills directory:
